@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>붉은악마</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background-color: #111;
+      color: #fff;
+    }
+
+    .hero {
+      position: relative;
+      width: 100%;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+
+    .hero img {
+      width: 100%;
+      height: 100vh;
+      object-fit: cover;
+      filter: brightness(0.6);
+      display: block;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.5rem;
+    }
+
+    .title {
+      font-size: 3rem;
+      font-weight: 900;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #ff2b2b;
+      text-shadow: 0 0 20px rgba(0, 0, 0, 0.9);
+      margin-bottom: 1rem;
+    }
+
+    .subtitle {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #ffe066;
+      text-shadow: 0 0 16px rgba(0, 0, 0, 0.9);
+      margin-bottom: 2rem;
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 0.9rem 2.4rem;
+      border-radius: 999px;
+      border: 2px solid #ffe066;
+      background: rgba(255, 255, 255, 0.04);
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .cta:hover {
+      background: #ffe066;
+      color: #111;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+    }
+
+    .info {
+      position: absolute;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.75);
+      text-align: right;
+    }
+
+    @media (max-width: 768px) {
+      .title {
+        font-size: 2.2rem;
+      }
+      .subtitle {
+        font-size: 1.4rem;
+      }
+      .cta {
+        font-size: 0.9rem;
+        padding: 0.8rem 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <!-- 사용자가 제공한 이미지 경로를 그대로 사용 -->
+    <img
+      src="https://cdn.lecturernews.com/news/photo/202304/124461_363853_1658.jpg"
+      alt="붉은악마 응원 이미지"
+    />
+    <div class="overlay">
+      <h1 class="title">붉은악마</h1>
+      <h2 class="subtitle">가자 월드컵으로!!!</h2>
+      <button class="cta" type="button">지금 함께 응원하기</button>
+    </div>
+    <div class="info">
+      <div>대한민국 축구 국가대표팀 공식 응원 페이지 콘셉트 예시</div>
+      <div>이 페이지는 학습·개인 용도 예제로만 사용하세요.</div>
+    </div>
+  </main>
+</body>
+</html>
